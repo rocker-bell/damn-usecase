@@ -1,0 +1,15 @@
+
+title: "damn-usecase"
+description: "Regular expressions explained through real-world use cases."
+baseurl: "/damn-usecase"
+url: "https://rocker-bell.github.io"
+
+theme: minima
+
+markdown: kramdown
+permalink: pretty
+
+header_pages:
+  - regex/index.md
+  - usecases/index.md
+  - exercises/index.md
