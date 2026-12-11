@@ -1,8 +1,10 @@
-
 title: "damn-usecase"
 description: "Regular expressions explained through real-world use cases."
+
 remote_theme: just-the-docs/just-the-docs
+
 color_scheme: dark
+
 baseurl: "/damn-usecase"
 url: "https://rocker-bell.github.io"
 
@@ -11,11 +13,5 @@ plugins:
 
 markdown: kramdown
 permalink: pretty
-
-header_pages:
-  - regex/index.md
-  - usecases/index.md
-  - exercises/index.md
-
 
 search_enabled: true

@@ -2,6 +2,8 @@
 layout: page
 title: Email Validation
 permalink: /regex/email-validation/
+parent: Regular Expressions
+nav_order: 1
 ---
 
 # Email Validation

@@ -1,4 +1,8 @@
-
+---
+layout: home
+title: Home
+nav_exclude: true
+---
 
 # damn-usecase
 
@@ -49,3 +53,5 @@ Challenge yourself with practical problems and solutions.
 damn-usecase is an open learning repository
 for developers who want to understand programming
 through practical examples.
+
+**Learn. Practice. Understand.**
