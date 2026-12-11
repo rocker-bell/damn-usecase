@@ -1,10 +1,10 @@
 
 ---
-layout: page
-title: Regular Expressions
-permalink: /regex/
+layout: default
+title: Regex
 has_children: true
 nav_order: 1
+permalink: /regex/
 ---
 
 # Regular Expressions

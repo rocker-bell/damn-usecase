@@ -1,9 +1,9 @@
 ---
-layout: page
+layout: default
 title: Email Validation
-permalink: /regex/email-validation/
-parent: Regular Expressions
+parent: Regex
 nav_order: 1
+permalink: /regex/email-validation/
 ---
 
 # Email Validation
