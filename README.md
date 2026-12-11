@@ -1,4 +1,4 @@
-damn-usecase
+# damn-usecase
 
 <h3 align="center">Stop memorizing. Start understanding.</h3>
 
@@ -14,7 +14,7 @@ Learn by doing. Understand by experimenting.
 <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
 </p>
 
-📖 About
+## 📖 About
 
 damn-usecase is an open learning repository designed to explore programming concepts through practical examples rather than just theory.
 
@@ -28,7 +28,7 @@ Practice through exercises and examples.
 
 Instead of memorizing syntax, focus on understanding the logic behind it.
 
-🌐 Website
+## 🌐 Website
 
 Explore the learning platform:
 
@@ -38,72 +38,78 @@ Explore the learning platform:
 </a>
 </p>
 
-📚 Topics
+## 📚 Topics
 1. Regular Expressions
 
 Learn how to recognize, validate, extract, and manipulate text using regular expressions.
 
-Topics include:
+### Topics include:
 
-Regex fundamentals
-Character classes
-Quantifiers
-Anchors
-Groups and capturing
-Lookaheads and lookbehinds
-Backreferences
-Email validation
-IPv4 address validation
-URL validation
-Text extraction and pattern matching
+- Regex fundamentals
+- Character classes
+- Quantifiers
+- Anchors
+- Groups and capturing
+- Lookaheads and lookbehinds
+- Backreferences
+- Email validation
+- IPv4 address validation
+- URL validation
+- Text extraction and pattern matching
+
 2. Programming
 
 Explore programming concepts and understand how they work in practice.
 
-Topics include:
+### Topics include:
 
-C and C++ fundamentals
-Variables and data types
-Pointers and memory management
-Functions
-Data structures
-Stack and Queue
-Algorithms
-Time and space complexity
+- C and C++ fundamentals
+- Variables and data types
+- Pointers and memory management
+- Functions
+- Data structures
+- Stack and Queue
+- Algorithms
+- Time and space complexity
+
 3. Developer Tools
 
 Learn practical tools and techniques used in everyday development.
 
-Topics include:
+### Topics include:
 
-Git and GitHub
-Linux commands
-Command-line utilities
-Shell scripting
-Development workflows
+- Git and GitHub
+- Linux commands
+- Command-line utilities
+- Shell scripting
+- Development workflows
+
+
 4. Real-world Use Cases
 
 Discover how programming concepts solve practical problems.
 
 Examples include:
 
-Data validation
-Text processing
-Log analysis
-Data extraction
-Input validation
-Pattern matching
-Automation
-Problem-solving techniques
+- Data validation
+- Text processing
+- Log analysis
+- Data extraction
+- Input validation
+- Pattern matching
+- Automation
+- Problem-solving techniques
+
 5. Exercises
 
 Practice what you learn through programming challenges.
 
-Learning levels:
+### Learning levels:
 
-Beginner
-Intermediate
-Advanced
+- Beginner
+- Intermediate
+- Advanced
+
 📂 Repository Structure
 text
 damn-usecase/
@@ -135,7 +141,7 @@ usecases/	Practical programming examples
 exercises/	Programming challenges
 🎯 Learning Approach
 
-Each topic aims to follow a practical learning structure.
+- Each topic aims to follow a practical learning structure.
 
 Section	Purpose
 Concept	Understand the fundamentals
@@ -146,7 +152,7 @@ Explanation	Understand how it works
 Use Cases	Discover practical applications
 Exercises	Practice independently
 
-The objective is not simply to provide solutions, but to explain the reasoning behind them.
+- The objective is not simply to provide solutions, but to explain the reasoning behind them.
 
 🛣️ Learning Roadmap
 Level	Focus	Goal
@@ -154,28 +160,29 @@ Level	Focus	Goal
 02 – Intermediate	Groups, quantifiers, structures	Understand patterns
 03 – Advanced	Complex techniques and algorithms	Solve challenging problems
 04 – Practical	Validation, extraction, parsing	Apply knowledge to real problems
+
 💻 Technologies
 
-Depending on the topic, examples and exercises may use:
+- Depending on the topic, examples and exercises may use:
 
-C / C++
-Python
-JavaScript
-PHP
-Bash
-Regular Expressions
-Git and GitHub
-Linux
-Jekyll
+- C / C++
+- Python
+- JavaScript
+- PHP
+- Bash
+- Regular Expressions
+- Git and GitHub
+- Linux
+- Jekyll
 ⚙️ Run Locally
 
-The website is built using Jekyll and the Just the Docs theme.
+- The website is built using Jekyll and the Just the Docs theme.
 
-Requirements
-Ruby
-RubyGems
-Bundler
-Installation
+### Requirements =
++ Ruby
++ RubyGems
++ Bundler
++ Installation
 
 1. Clone the repository
 
@@ -208,21 +215,24 @@ http://localhost:4000/damn-usecase/
 
 🤝 Contributing
 
-Contributions, suggestions, corrections, and new examples are welcome.
+### Contributions, suggestions, corrections, and new examples are welcome.
 
-How to contribute
-Fork the repository.
-Create a new branch.
-Add your example, exercise, or improvement.
-Commit your changes.
-Submit a Pull Request.
-Contribution Guidelines
+How to contribute ?
++ Fork the repository.
++ Create a new branch.
++ Add your example, exercise, or improvement.
++ Commit your changes.
++ Submit a Pull Request.
++ Star the repository
 
-When contributing, try to keep examples:
+### Contribution Guidelines
 
-Simple and understandable.
-Practical and relevant.
-Properly explained.
++ When contributing, try to keep examples:
+
+- Simple and understandable.
+- Practical and relevant.
+- Properly explained.
+
 Consistent with the project's learning approach.
 💡 Philosophy
 
@@ -232,9 +242,9 @@ It is about understanding concepts, recognizing problems, and knowing which tool
 
 Don't just learn how something works. Learn when, why, and where to use it.
 
-👨‍💻 Author
+### 👨‍💻 Author
 
-Created and maintained by rocker-bell.
+Created and maintained by @AnassOnline.
 
 <p align="center">
 <strong>damn-usecase</strong>
